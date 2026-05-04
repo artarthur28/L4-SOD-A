@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Mission | Cultural Day Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs"></div>
+    <h2>WMHS Cultral Celebration</h2>
+    
+    <nav class="navbar">       
+        <div class="nav-links">
+            
+        </div>
+    </nav>
+
+    <div class="dashboard">
+        <!-- Left: Form -->
+        <div class="glass-card main-form">
+            <header class="card-header">
+                <h2>Registration</h2>
+                <p>Join the World Mission Cultural Celebration</p>
+            </header>
+            
+            <form id="registrationForm">
+                <div class="input-group">
+                    <input type="text" id="fullName" required placeholder=" ">
+                    <label>Full Name</label>
+                </div>
+
+                <div class="grid-2">
+                    <div class="input-group">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label>Email Address</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="tel" id="phone" required placeholder=" ">
+                        <label>Phone Number</label>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <select id="participationType" required>
+                        <option value="" disabled selected>Role</option>
+                        <option value="Performer">Performer</option>
+                        <option value="Volunteer">Volunteer</option>
+                        <option value="Attendee">Attendee</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <input type="text" id="culture" required placeholder=" ">
+                    <label>Culture/Country Represented</label>
+                </div>
+
+                <div class="radio-section">
+                    <p>Gender Identity</p>
+                    <div class="radio-wrapper">
+                        <label><input type="radio" name="gender" value="Male" checked> <span>Male</span></label>
+                        <label><input type="radio" name="gender" value="Female"> <span>Female</span></label>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <textarea id="specialRequests" placeholder="Special requirements or accessibility needs..."></textarea>
+                </div>
+
+                <div class="checkbox-wrapper">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">I accept the event privacy policy</label>
+                </div>
+
+                <button type="submit" class="btn-primary">Finalize Registration</button>
+            </form>
+        </div>
+
+        <!-- Right: Stats & List -->
+        <div class="side-panel">
+            <div class="glass-card stats-card">
+                <div class="stat">
+                    <span class="stat-label">Registered</span>
+                    <span class="stat-value" id="count">0</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Capacity</span>
+                    <span class="stat-value">500</span>
+                </div>
+            </div>
+
+            <div class="glass-card list-card">
+                <h3>Live Roster</h3>
+                <div id="participantList" class="scroll-area">
+                    <!-- Dynamic Items -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
